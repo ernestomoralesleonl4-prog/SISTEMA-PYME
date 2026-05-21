@@ -1,0 +1,89 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.controls {
+  text-align: center;
+  margin: 1rem;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.productos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card.stock-bajo {
+  border-left: 5px solid #e74c3c;
+  background: #fdf2f2;
+}
+
+.formulario {
+  background: white;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 8px;
+}
+
+.oculto {
+  display: none;
+}
+
+
+.alertas-contenedor {
+  padding: 0 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.alerta-aviso {
+  background: #ff9800;
+  color: white;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .productos {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 250px;
+  }
+  
+  .formulario {
+    max-width: 400px;
+    margin: 2rem auto;
+  }
+}

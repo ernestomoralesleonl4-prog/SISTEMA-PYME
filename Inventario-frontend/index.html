@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Inventario PyME</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Inventario PyME</h1>
+</header>
+
+<main>
+  <div id="alertasStock" class="alertas-contenedor"></div>
+
+  <section class="controls">
+    <button id="btnAgregar">Agregar Producto</button>
+  </section>
+
+  <section id="listaProductos" class="productos"></section>
+
+  <form id="formulario" class="formulario oculto">
+    <h2 id="formTitulo">Nuevo Producto</h2>
+    <input type="text" id="nombre" placeholder="Nombre" required>
+    <input type="number" id="precio" placeholder="Precio" step="0.01" required>
+    <input type="number" id="stock" placeholder="Stock" required>
+    <div class="form-buttons">
+      <button type="button" id="guardar">Guardar</button>
+      <button type="button" id="cancelar">Cancelar</button>
+    </div>
+  </form>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
